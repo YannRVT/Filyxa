@@ -46,6 +46,20 @@ connecte directement Claire. `--reset` repart d'une base vierge, `-d <appareil>`
 | `claire@filyxa.local` | Admin de « Atelier Démo » |
 | `lea@filyxa.local` | Lectrice de « Atelier Démo » |
 | `super@filyxa.local` | Super-admin (console de création d'ateliers) |
+| `thomas@filyxa.local` | Éditeur de « Atelier Démo » |
+| `marco@filyxa.local` | Admin du fournisseur « Tissage Démo » (disponibilité par paliers) |
+| `giulia@filyxa.local` | Admin du fournisseur « Lanificio Biella » (stock exact, interface en italien) |
+| `joao@filyxa.local` | Admin du fournisseur « Têxteis do Porto » (300 références, disponibilité masquée, portugais) |
+| `paul@filyxa.local` | Admin de « Maison Verdier » (offre Essentiel sans Pro, quota de scans épuisé, anglais) |
+| `volume@filyxa.local` | Admin de « Atelier Volume » (1 500 matières, 80 modèles : test de charge) |
+
+Le jeu de démonstration (`supabase/seed_demo.sql`) couvre tout le parcours : matières liées,
+à confirmer et refusées, cas limites (nom très long, caractères spéciaux, fiche vide), cinq collections
+avec tous les statuts de modèle, grilles de tailles, gradation, coûts et coefficient sous le minimum,
+réservations de stock avec manque, échéances en retard, signalements, notifications lues et non lues,
+liens publics (`/s/demo-matiere`, `/s/demo-modele`, `/s/demo-collection`, `/s/demo-expire`,
+`/s/demo-revoque`). Fichiers d'import piégés : `supabase/demo/import_atelier_demo.csv` (Claire ou
+Thomas) et `supabase/demo/import_fournisseur_tissage.csv` (Marco).
 
 ### 1. Supabase en local
 

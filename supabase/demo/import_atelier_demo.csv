@@ -1,0 +1,20 @@
+Désignation;Fournisseur;Réf;Coloris;Compo;Grammage;Laize;Armure;Usages;Labels;Stock;Prix;Catégorie;Remarques
+Sergé laine froide noir;Tissage Démo;TD-SRG-280-NO;Noir;62% laine 38% polyester;280;150;sergé;veste, pantalon;RWS;45;23,50;AH27;Lien automatique attendu (code exact)
+Flanelle bleu nuit;Lanificio Biella;LB 7710 BL;Bleu nuit;100% WO;320 g/m²;150 cm;twill;veste;RWS;12;38;AH27;Code avec espaces : lien automatique attendu
+Popeline à confirmer;Tissage Démo;TD-POP-11;Blanc;100% coton;110;150;toile;chemise;;30;8,60;basiques;Code tronqué : « à confirmer » attendu
+Gabardine camel;Tissage Démo;TD-GAB-245;Camel;;;;;;;140;17,20;AH27;Matière existante liée : seul le privé change
+Velours milleraies;Tissage Démo;TD-VEL-999;Bordeaux;;;;;;;20;;;Déjà refusée : pas de nouvelle proposition
+Doublure viscose;;;Vert sapin;;;;;;;180;;basiques;Existante sans code (même nom + coloris) : mise à jour
+Toile de Jouy;Pierre Frey;PF-TJ-01;Rouge/écru;100% CO;210;140;toile;maison;;18;32 €;déco;Nouvelle matière sans correspondance
+Toile de Jouy;Pierre Frey;PF-TJ-01;Rouge/écru;100% CO;210;140;toile;maison;;18;32 €;déco;Doublon dans le fichier
+Composition fausse;Inconnu;XX-0001;Bleu;60% CO 50% PES;150;140;toile;;;10;;;Total 110 % : refusée
+;Sans nom;XX-0002;Gris;100% CO;150;140;;;;5;;;Nom manquant : refusée
+Grammage aberrant;Test;XX-0003;Gris;100% WO;9999;150;;;;5;;;Grammage hors limites
+Stock négatif;Test;XX-0004;Noir;100% PES;120;150;;;;-5;;;Stock négatif
+Mohair rose;Lanificio Biella;LB-MOH-450;Rose antique;70% mohair 30% polyamide;450;140;;manteau;;8;54;AH27;Lien (disponibilité masquée chez le fournisseur)
+Jersey portugais;Têxteis do Porto;TP-0042;Bleu ciel;100% coton;;;jersey;maille;GOTS;60;7,90;PE28;Lien vers le catalogue de 300 références
+Toile de lin;Tissage;TD LIN 190;Naturel;100% lin;190;145;toile;chemise / pantalon;OEKO-TEX;40;13,90;Capsule Lin;Fournisseur abrégé : lien attendu
+Crêpe fluide;Tissage Demo;TD-CRP-140;Écru;100% viscose;150;140;crêpe;robe;;25;11,30;PE28;Fournisseur sans accent : lien attendu
+  Coton ciré  ;British Millerain;BM-WX-8;Jaune moutarde;100% CO;270;150;;;;31;27,50;AH27;Espaces autour du nom : existante mise à jour
+Soie sauvage;Bianchi Seta;BS-SS-11;Ivoire;100% soie;95;140;toile;robe, chemise;;9,5;61,00;PE28;Stock décimal
+Polyester technique;Schoeller;SC-TECH-1;Orange fluo;100% polyester;140;150;;sport;bluesign;0;19;PE28;Stock à zéro

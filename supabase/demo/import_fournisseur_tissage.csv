@@ -1,0 +1,13 @@
+code,name,color,hex,composition,weight,width,weave,certifications,uses,stock,lead time
+TD-SRG-280,Sergé laine froide,Marine,#2F4A6B,62% WO 38% PES,280,150,twill,RWS,"jacket, trousers",500,4
+td srg 280 no,Sergé laine froide (noir profond),Noir,#1C1C1E,62% WO 38% PES,280,150,twill,RWS,jacket,180,4
+TD-RET-500,Velours lisse,Noir,#151515,100% CO,310,140,velvet,,jacket,90,5
+TD-NEW-001,Seersucker coton,Rayé bleu,#8FB3D9,100% CO,130,145,dobby,GOTS,"shirt, dress",320,3
+TD-NEW-002,Tencel twill,Sauge,#9BAE95,100% CLY,190 g/m²,150 cm,twill,EU Ecolabel,"trousers, dress",45,2
+TD-NEW-003,Organza de soie,Champagne,#E9D9B6,100% SE,35,140,plain,,dress,0,8
+TD-NEW-004,Laine mérinos jersey,Gris chiné,#9A9A9C,100% WO,210,160,jersey,RWS,knitwear,0,
+TD-NEW-005,Coloris hex invalide,Vert,#GG0000,100% CO,150,150,plain,,,100,2
+,Code manquant,Bleu,#1E2B4A,100% CO,150,150,plain,,,100,2
+TD-NEW-006,Composition impossible,Blanc,#FFFFFF,80% CO 30% PES,150,150,plain,,,100,2
+TD-NEW-007,Délai trop long,Noir,#111111,100% PES,150,150,plain,,,100,200
+TD-NEW-001,Doublon dans le fichier,Rayé bleu,#8FB3D9,100% CO,130,145,dobby,,,10,3
